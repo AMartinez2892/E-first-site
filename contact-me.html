@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>Edwin Martinez</h1>
+        <p>Welcome to my very <strong>First Site</strong></p>
+        <nav>
+            <ul>
+                <li><a href="/home">Home</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="about me">
+            <h2>About Me</h2>
+            <p>
+                Hello! I am a passionate web developer based in Charlotte, North Carolina. I started teaching my self how to code. And as far I have got I'm really enjoing it. I have got a certificade for completing Python. Next started learnig about Full-Stack developer where the goal is craft, clean, accessible and user-friendly websites usin modern HTML, CSS, and JavaScript. When I'm not learnig, you can find me spending time with family and others.
+            </p>
+        </section>
+        <section id="contact">
+            <h2>Get in Touch</h2>
+            <p>Have a question or want to work together? Drop me a message below!</p>
+            <form action="/submit-contact" method="POST">
+                <fieldset>
+
+                    <legend>Contact Inquiry Form</legend>
+                <p>
+                    <label for="user_-ame">Full Name</label>
+                    <input type="text" id="user-name" name="name" required placeholder="Edwin Martinez">
+                </p>
+
+                <p>
+                    <label for="user-email">Email Address</label>
+                    <input type="email" id="user-email" name="email" required placeholder="anibalmartinez28@icloud.com">
+                </p>
+
+                <p>
+                    <label for="conatact-reason">Reason for Contact:</label>
+                    <select id="conatact-reason" name="reason" required>
+                        <option value="" disabled selected>-- Please choose an option ---</option>
+                        <option value="general">General Inquiry</option>
+                        <option value="support">Technical Support</option>
+                        <option value="billing">Billing / Account Qestion</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="user-message">Your Message:</label>
+                    <textarea id="user-message" name="message" rows="5" cols="40" required placeholder="Type your message here..."></textarea>
+                </p>
+
+                <p>
+                    <button type="submit">Submit Request</button>
+                </p>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Posted by Edwin</p>
+    </footer>
+</body>
+</html>
